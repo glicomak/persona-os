@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+body {
+  background-color: #1c1c1e;
+  color: #ebeff3;
+  margin: 0;
+  overflow: hidden;
+}
+
+a {
+  @apply hover:underline;
+}
+
+h1 {
+  @apply text-2xl;
+  @apply font-medium;
+  @apply my-2;
+}
+
+p {
+  @apply my-2
+}
+
+.section {
+  @apply w-full;
+  @apply p-4;
+  @apply border-b border-gray-600;
+}
+
+.entity-form {
+  @apply flex w-full items-end gap-3;
+}
+
+.form-field {
+  @apply flex min-w-0 flex-col gap-1;
+}
+
+.form-field--grow {
+  @apply flex-1;
+}
+
+.form-field--narrow {
+  @apply w-24 shrink-0;
+}
+
+.form-field--wide {
+  @apply w-48 shrink-0;
+}
+
+.form-field--date {
+  @apply w-36 shrink-0;
+}
+
+.form-label {
+  @apply text-xs text-gray-400;
+}
+
+.form-input {
+  @apply w-full px-2 py-1.5 text-sm outline-none;
+  background-color: #2c2c2e;
+  color-scheme: dark;
+}
+
+.form-field--color {
+  @apply w-20 shrink-0;
+}
+
+.form-color {
+  @apply h-9 w-full cursor-pointer border-0 bg-transparent p-0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.form-color::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-color::-webkit-color-swatch {
+  border: none;
+}
+
+.form-color::-moz-color-swatch {
+  border: none;
+}
+
+.form-button {
+  @apply shrink-0 bg-gray-600 px-4 py-1.5 text-sm font-medium cursor-pointer;
+}
+
+.empty-state {
+  @apply text-gray-400;
+}
+
+.app-shell {
+  @apply flex h-screen overflow-hidden;
+}
+
+.app-content {
+  @apply min-w-0 flex-1 overflow-y-auto;
+}
+
+.navbar {
+  @apply flex h-full w-12 shrink-0 flex-col gap-2 overflow-hidden border-r border-gray-600 p-2;
+}
+
+.nav-action {
+  @apply inline-flex h-8 w-8 cursor-pointer items-center justify-center border-0 bg-transparent p-0 text-gray-400;
+}
+
+.nav-action:hover {
+  @apply text-gray-200;
+}
+
+.nav-action--active {
+  @apply text-gray-100;
+}
+
+.nav-action svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
